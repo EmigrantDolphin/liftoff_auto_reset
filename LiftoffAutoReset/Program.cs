@@ -8,8 +8,8 @@ Console.WriteLine($"Velocity impulse: {Config.VelocityImpulse} m/s");
 Console.WriteLine($"Cooldown       : {Config.CooldownSeconds}s");
 Console.WriteLine();
 // Verify TelemetryConfiguration.json is in place
-var localAppData = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
-var telemetryConfigPath = Path.Combine(localAppData, "Liftoff", "TelemetryConfiguration.json");
+var localAppDataLow = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "AppData", "LocalLow");
+var telemetryConfigPath = Path.Combine(localAppDataLow, "LuGus Studios", "Liftoff", "TelemetryConfiguration.json");
 
 if (!File.Exists(telemetryConfigPath))
 {
